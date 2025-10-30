@@ -1,0 +1,11 @@
+title: "Jogo da Velha Futurista ⚡"
+description: "Versão moderna e futurista do clássico Jogo da Velha, desenvolvida por Ramon Ferreira Barbosa com HTML, CSS e JavaScript."
+theme: jekyll-theme-minimal
+show_downloads: true
+logo: /assets/logo.png
+github:
+  is_project_page: true
+  repository_url: https://github.com/ramonferreirab/jogo-da-velha
+social_links:
+  github: https://github.com/ramonferreirab
+  linkedin: https://www.linkedin.com/in/ramonferreirab

@@ -1,0 +1,49 @@
+# ======================================================
+# 🔧 Configuração de normalização de arquivos (Ramon Barbosa)
+# ======================================================
+
+# Normaliza arquivos de texto para LF (Unix)
+* text=auto eol=lf
+
+# Força EOL correto por tipo
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+
+# Código e configs
+*.{html,css,js,json,xml,yml,yaml,md,txt} text eol=lf
+*.svg text eol=lf
+
+# Evita diffs barulhentos em arquivos minificados
+*.min.js -diff -merge
+*.min.css -diff -merge
+
+# Arquivos binários (não converter)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.pdf binary
+*.zip binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# Ignorar certas pastas no linguist do GitHub
+assets/** linguist-vendored
+dist/** linguist-vendored
+build/** linguist-vendored
+docs/** linguist-documentation
+
+# Ignorar pastas no export (.zip)
+.github/ export-ignore
+tests/** export-ignore
+scripts/dev/** export-ignore

@@ -1,0 +1,134 @@
+/* =========================================================
+   🎮 Jogo da Velha - Tema Futurista Neon (by Ramon Barbosa)
+   ========================================================= */
+
+body {
+  background: radial-gradient(circle at center, #0a0a0f 0%, #030308 100%);
+  color: #00ffff;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Efeito de brilho no texto principal */
+h1 {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff, 0 0 30px #0099cc;
+  letter-spacing: 2px;
+  font-size: 2.2em;
+  margin-bottom: 20px;
+}
+
+/* Tabuleiro (quadrados) */
+.quadrado {
+  text-align: center;
+  width: 80px;
+  height: 80px;
+  background: rgba(0, 255, 255, 0.08);
+  border: 2px solid #00ffff;
+  border-radius: 10px;
+  display: inline-block;
+  font-size: 50px;
+  font-weight: bold;
+  margin: 5px;
+  cursor: pointer;
+  color: #00ffff;
+  box-shadow: 0 0 10px #00ffff40;
+  transition: all 0.3s ease;
+}
+
+.quadrado:hover {
+  transform: scale(1.1);
+  background: rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 20px #00ffff80;
+}
+
+/* Painéis de status */
+.jogador, .vencedor {
+  font-size: 1.4em;
+  margin-top: 20px;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+#vencedor-selecionado {
+  color: #39ff14;
+  text-shadow: 0 0 10px #39ff14;
+}
+
+/* Botão */
+button {
+  background: linear-gradient(90deg, #00ffff, #0066ff);
+  border: none;
+  color: #000;
+  margin-top: 20px;
+  width: 160px;
+  height: 45px;
+  font-size: 1em;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00ffff80;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #00ffff, 0 0 50px #0066ff;
+}
+
+/* Container principal */
+.q1 {
+  background: rgba(0, 0, 0, 0.8);
+  border: 3px solid #00ffff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 25px #00ffff40;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Rodapé */
+footer {
+  margin-top: 25px;
+  background: transparent;
+  color: #00ffff;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px #00ffff;
+}
+
+footer p {
+  margin: 0;
+}
+/* === ✨ Animação de vitória (neon pulsante) === */
+@keyframes glow-win {
+  0%, 100% { box-shadow: 0 0 15px #39ff14, 0 0 40px #00ff99; }
+  50% { box-shadow: 0 0 30px #39ff14, 0 0 80px #00ffcc; }
+}
+
+.vitoria {
+  background: rgba(57, 255, 20, 0.1);
+  color: #39ff14 !important;
+  animation: glow-win 1s infinite alternate;
+}
+.tabuleiro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 30px auto;
+}
+
+.linha {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
